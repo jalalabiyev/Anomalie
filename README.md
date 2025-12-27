@@ -3,7 +3,9 @@
 Small ELT workflow for a raw permits table.
 
 ## Dataset
-- Source table: `bronze.building_permit_raw`
+-API_URL = "https://data.calgary.ca/resource/c2es-76ed.json"
+
+I have already uploaded this data to PostgreSQL as bronze.
 
 ## What I did (Silver)
 - Safe type casting (dates/numerics)
@@ -19,6 +21,4 @@ Small ELT workflow for a raw permits table.
 ## Scripts
 - `checks.sql` — bronze + silver--- transform
 
-API_URL = "https://data.calgary.ca/resource/c2es-76ed.json"
 
-I have already uploaded this data to PostgreSQL as bronze.
